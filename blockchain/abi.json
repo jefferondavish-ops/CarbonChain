@@ -1,0 +1,17 @@
+[
+ "function admin() view returns (address)",
+ "function creditCount() view returns (uint256)",
+ "function registered(address) view returns (bool)",
+ "function credits(uint256) view returns (uint256 id,address owner,uint256 quantity,string project,uint256 pricePerUnit,bool listed,bool retired,uint256 issuedAt)",
+ "function registerCompany(address company)",
+ "function issueCredit(address to,uint256 quantity,string project) returns (uint256)",
+ "function listForSale(uint256 id,uint256 pricePerUnit)",
+ "function purchaseCredit(uint256 id,uint256 quantity) payable",
+ "function retireCredit(uint256 id)",
+ "function getTransactionHistory() view returns (tuple(uint256 id,string kind,uint256 creditId,address fromAddr,address toAddr,uint256 quantity,uint256 value,uint256 timestamp)[])",
+ "event CompanyRegistered(address indexed company)",
+ "event CreditIssued(uint256 indexed id,address indexed to,uint256 quantity,string project)",
+ "event CreditListed(uint256 indexed id,address indexed owner,uint256 pricePerUnit)",
+ "event CreditPurchased(uint256 indexed id,uint256 indexed newId,address indexed buyer,address seller,uint256 quantity,uint256 value)",
+ "event CreditRetired(uint256 indexed id,address indexed owner,uint256 quantity)"
+]

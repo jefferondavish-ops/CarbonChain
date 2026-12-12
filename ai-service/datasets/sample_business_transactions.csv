@@ -1,0 +1,5 @@
+tx_id,seller_id,buyer_id,quantity,price_per_credit,total_price,demo_flag
+1,2,1,200,110,22000,0
+2,3,1,150,105,15750,0
+3,4,2,80,112,8960,0
+4,5,3,1000,108,108000,1

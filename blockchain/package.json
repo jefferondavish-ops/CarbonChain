@@ -1,0 +1,2 @@
+{ "name": "carbonchain-blockchain", "private": true, "scripts": { "compile": "hardhat compile", "test": "hardhat test", "deploy:ganache": "hardhat run scripts/deploy.js --network ganache" },
+  "devDependencies": { "hardhat": "^2.22.0", "@nomicfoundation/hardhat-toolbox": "^5.0.0" } }
